@@ -1,0 +1,36 @@
+# Dependencies
+
+node_modules/
+
+
+
+# Build output
+
+dist/
+
+
+
+# Environment
+
+
+
+.env.*.local
+
+
+
+# Logs
+
+*.log
+
+
+
+# OS / editor
+
+.DS_Store
+
+Thumbs.db
+
+.vscode/
+
+.idea/
+config.bat
